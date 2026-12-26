@@ -13,6 +13,7 @@ android.api = 35
 android.minapi = 21
 android.archs = arm64-v8a
 android.build_tools_version = 35.0.0
+p4a.branch = release-2024.01.21
 
 [buildozer]
 log_level = 2
